@@ -262,6 +262,7 @@
   <script>
     // Inline line-icons (stroke = currentColor) — render identically everywhere, no emoji/icon-font needed.
     const ICONS = {
+      snow:'<circle cx="12" cy="13" r="7"/><path d="M3 21h18"/><path d="M9 11h.01M14 15h.01"/>',
       pick:'<path d="M4 9c4-5 12-5 16 0"/><path d="M12 6v14"/>',
       pipe: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5.5"/><circle cx="12" cy="12" r="2.5"/>',
       pen: '<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M14 6l4 4"/>',
@@ -301,6 +302,7 @@
     // Each section has ONE accent colour. Edit lists to add/remove projects.
     const SECTIONS = [
       { title: 'Spil', accent: '#34f5ff', items: [
+        { name: 'Snowball', icon: 'snow', desc: 'Rul en snebold ned ad bjerget — større vinder.', url: 'https://bordingcode.github.io/snowball/' },
         { name: 'Deepward', icon: 'pick', desc: 'Pixel-roguelike — grav dybere, vælg boons, opgradér med malm.', url: 'https://bordingcode.github.io/deepward/' },
         { name: 'Lanternsea', icon: 'cards', desc: 'Samlekortspil — riv pakker op, sejl mod fyret.', url: 'https://bordingcode.github.io/lanternsea/' },
         { name: 'HOLO', icon: 'cards', desc: 'Booster-pakke roguelite — vind kampe, riv pakker op.', url: 'https://bordingcode.github.io/holo/' },
